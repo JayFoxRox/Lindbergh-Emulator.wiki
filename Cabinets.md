@@ -1,4 +1,6 @@
-Also see [JVS Maps](JVS Maps) for more input details.
+## Note
+
+**Also see [[JVS Maps]] for more input details.**
 
 # OutRun 2 SP SDX
 
