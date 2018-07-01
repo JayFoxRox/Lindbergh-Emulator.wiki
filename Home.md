@@ -1,0 +1,1 @@
+Welcome to the Lindbergh-Emulator wiki!
